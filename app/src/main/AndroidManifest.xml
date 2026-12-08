@@ -7,7 +7,8 @@
 
     <application
         android:allowBackup="false"
-        android:label="SmishScan">
+        android:label="SmishScan"
+        android:theme="@android:style/Theme.Material.Light.DarkActionBar">
 
         <activity
             android:name=".ui.MainActivity"
@@ -17,6 +18,16 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name=".ui.WarningActivity"
+            android:label="Warning"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.TestActivity"
+            android:label="Test a message"
+            android:exported="false" />
 
         <receiver
             android:name=".ui.SmsReceiver"
