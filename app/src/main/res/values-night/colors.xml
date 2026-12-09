@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode. Colors not listed here are the same as in values/colors.xml. -->
+    <color name="background">#FF121821</color>
+    <color name="surface">#FF1B2330</color>
+    <color name="outline">#FF334155</color>
+    <color name="outline_strong">#FF7D8899</color>
+    <color name="text_primary">#FFE8EDF4</color>
+    <color name="text_secondary">#FFA9B4C3</color>
+    <color name="text_hint">#FF8E99A8</color>
+    <color name="primary">#FFA8C7FA</color>
+    <color name="on_primary">#FF0F2747</color>
+    <color name="ripple">#33FFFFFF</color>
+    <color name="ripple_on_primary">#1F0F2747</color>
+
+    <color name="danger_container">#FF3B1416</color>
+    <color name="on_danger_container">#FFFFB4AB</color>
+    <color name="safe_container">#FF12301A</color>
+    <color name="on_safe_container">#FFA5D6A7</color>
+    <color name="warning_container">#FF3A2A06</color>
+    <color name="on_warning_container">#FFFFD27A</color>
+
+    <color name="rule_r1_bg">#FF4A1A1A</color>
+    <color name="rule_r1_fg">#FFFFB4AB</color>
+    <color name="rule_r2_bg">#FF4A3510</color>
+    <color name="rule_r2_fg">#FFFFD27A</color>
+    <color name="rule_r3_bg">#FF4A1A33</color>
+    <color name="rule_r3_fg">#FFFFB0D5</color>
+    <color name="rule_r4_bg">#FF1E2D52</color>
+    <color name="rule_r4_fg">#FFB8CBFF</color>
+    <color name="rule_r5_bg">#FF12393E</color>
+    <color name="rule_r5_fg">#FF9EE3EC</color>
+    <color name="rule_r6_bg">#FF33224F</color>
+    <color name="rule_r6_fg">#FFD9C2FF</color>
+    <color name="rule_other_bg">#FF2A3443</color>
+    <color name="rule_other_fg">#FFC5CFDC</color>
+</resources>

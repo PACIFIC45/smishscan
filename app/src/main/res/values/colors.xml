@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand and icon colors: the same in light and dark mode. -->
+    <color name="icon_background">#FF0F2747</color>
+    <color name="icon_foreground">#FFFFFFFF</color>
+    <color name="icon_accent">#FFFFB020</color>
+    <color name="header">#FF0F2747</color>
+    <color name="on_header">#FFFFFFFF</color>
+    <color name="header_subtitle">#FFC9D6EA</color>
+    <color name="ripple_on_header">#33FFFFFF</color>
+    <color name="notification_accent">#FFFFB020</color>
+    <color name="danger">#FFD32F2F</color>
+    <color name="on_danger">#FFFFFFFF</color>
+    <color name="ripple_mask">#FFFFFFFF</color>
+    <!-- Android 8.0 cannot draw dark navigation-bar buttons, so its bar stays black. -->
+    <color name="nav_bar_legacy">#FF000000</color>
+
+    <!-- Light mode. Dark-mode values are in values-night/colors.xml. -->
+    <color name="background">#FFF6F8FB</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="outline">#FFD5DCE6</color>
+    <color name="outline_strong">#FF7A8699</color>
+    <color name="text_primary">#FF14202E</color>
+    <color name="text_secondary">#FF4A5668</color>
+    <color name="text_hint">#FF5F6B7C</color>
+    <color name="primary">#FF0F2747</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="ripple">#1F0F2747</color>
+    <color name="ripple_on_primary">#33FFFFFF</color>
+
+    <color name="danger_container">#FFFDECEC</color>
+    <color name="on_danger_container">#FF8C1D18</color>
+    <color name="safe_container">#FFE7F4E8</color>
+    <color name="on_safe_container">#FF1B5E20</color>
+    <color name="warning_container">#FFFFF4DC</color>
+    <color name="on_warning_container">#FF6B4500</color>
+
+    <!-- One chip color per rule. -->
+    <color name="rule_r1_bg">#FFFDE7E7</color>
+    <color name="rule_r1_fg">#FF8C1D18</color>
+    <color name="rule_r2_bg">#FFFFF0D6</color>
+    <color name="rule_r2_fg">#FF6B4500</color>
+    <color name="rule_r3_bg">#FFFCE4F1</color>
+    <color name="rule_r3_fg">#FF7A1F4F</color>
+    <color name="rule_r4_bg">#FFE6ECFA</color>
+    <color name="rule_r4_fg">#FF1F3A7A</color>
+    <color name="rule_r5_bg">#FFE3F2F4</color>
+    <color name="rule_r5_fg">#FF0F5560</color>
+    <color name="rule_r6_bg">#FFEEE6FA</color>
+    <color name="rule_r6_fg">#FF4B2A7F</color>
+    <color name="rule_other_bg">#FFECEFF3</color>
+    <color name="rule_other_fg">#FF3A4555</color>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Stable id so the page's scroll position survives rotation. -->
+    <item name="page_scroll" type="id" />
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 8.1+: navigation bar matches the page; its buttons turn dark in light mode. -->
+    <style name="Theme.SmishScan" parent="Base.Theme.SmishScan">
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightNavigationBar">@bool/light_system_bars</item>
+    </style>
+</resources>
