@@ -55,7 +55,7 @@ class MainActivity : Activity() {
             val time = DateFormat.format("MMM d, h:mm a", f.time)
             val rules = f.matches.joinToString { it.ruleId }
             column.addView(Button(this).apply {
-                isAllCaps = false
+                transformationMethod = null
                 text = "${f.sender}, $time ($rules)\n${f.body.take(60)}"
                 setOnClickListener {
                     startActivity(Intent(context, WarningActivity::class.java).putExtra("id", f.id))
