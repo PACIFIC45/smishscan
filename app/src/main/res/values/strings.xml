@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmishScan</string>
+    <string name="app_tagline">Smishing warnings for your texts</string>
+
+    <!-- Screen titles (also used as activity labels in the manifest) -->
+    <string name="title_warning">Warning</string>
+    <string name="title_test">Test a message</string>
+
+    <!-- Main screen -->
+    <string name="status_on_title">Protection is on</string>
+    <string name="status_on_body">SmishScan checks new texts as they arrive and warns you if one looks like smishing.</string>
+    <string name="status_off_title">Protection is off</string>
+    <string name="status_off_body">SmishScan can\'t warn you until SMS and notification access are allowed.</string>
+    <string name="allow_access">Allow access</string>
+    <string name="action_test_message">Test a message</string>
+    <string name="flagged_title">Flagged messages</string>
+    <string name="empty_title">No flagged messages</string>
+    <string name="empty_body">When a text looks like smishing, it will appear here.</string>
+
+    <!-- Rule chips and source tags -->
+    <string name="source_text">text</string>
+    <string name="source_link">link</string>
+    <string name="chip_rule_source">%1$s · %2$s</string>
+    <string name="badge_found_in">Found in %1$s</string>
+
+    <!-- Warning screen -->
+    <string name="warning_title">Possible smishing</string>
+    <string name="warning_subtitle">Don\'t open links or reply with personal details.</string>
+    <string name="message_section">Message</string>
+    <string name="from_label">From</string>
+    <string name="received_label">Received %1$s</string>
+    <string name="why_flagged">Why it was flagged</string>
+    <string name="what_to_do">What to do</string>
+    <string name="tip_links">Don\'t tap any links in the message.</string>
+    <string name="tip_reply">Don\'t reply with passwords, OTPs, or personal details.</string>
+    <string name="tip_contact">If you\'re unsure, contact the company through its official app, website, or hotline.</string>
+    <string name="not_saved">This message is no longer saved.</string>
+    <string name="demo_note">Demo result: the classifier isn\'t implemented yet.</string>
+
+    <!-- Test screen -->
+    <string name="test_intro">Paste a text message to check it against SmishScan\'s rules. Nothing is saved.</string>
+    <string name="test_hint">Paste a message here</string>
+    <string name="try_example">Try an example</string>
+    <string name="example_smishing_label">Smishing example</string>
+    <string name="example_normal_label">Normal example</string>
+    <string name="example_smishing_text">URGENT! Claim your prize http://gcash-promo.xyz</string>
+    <string name="example_normal_text">Hi mom, see you at dinner tonight.</string>
+    <string name="scan_message">Scan message</string>
+    <string name="result_safe_title">No rule matched</string>
+    <string name="result_safe_body">That doesn\'t guarantee it\'s safe.</string>
+    <string name="result_smish_title">Possible smishing</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">Smishing warnings</string>
+    <string name="notification_title">Possible smishing from %1$s</string>
+
+    <!-- Accessibility (content descriptions) -->
+    <string name="cd_back">Back</string>
+    <string name="cd_app_logo">SmishScan logo</string>
+    <string name="cd_status_on">Protected</string>
+    <string name="cd_status_off">Not protected</string>
+    <string name="cd_warning">Warning</string>
+    <string name="cd_no_match">No match</string>
+    <string name="cd_info">Note</string>
+    <string name="cd_rule_chip">Rule %1$s, found in %2$s</string>
+    <string name="cd_flagged_card">Flagged message from %1$s, received %2$s. Matched rules: %3$s. Opens the warning.</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Adaptive icon foreground: white shield, navy speech bubble (SMS), amber alert mark.
+    All artwork stays inside the central 66dp safe zone of the 108dp canvas
+    (every point is within 33dp of the centre, so circle, squircle and square masks never clip it).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield -->
+    <path
+        android:fillColor="@color/icon_foreground"
+        android:pathData="M54,28L76,36L76,54C76,68 66,78 54,82C42,78 32,68 32,54L32,36Z" />
+    <!-- Speech bubble with tail -->
+    <path
+        android:fillColor="@color/icon_background"
+        android:pathData="M44,39H64A6,6 0,0 1,70 45V56A6,6 0,0 1,64 62H52L42,69L45,62H44A6,6 0,0 1,38 56V45A6,6 0,0 1,44 39Z" />
+    <!-- Alert mark -->
+    <path
+        android:fillColor="@color/icon_accent"
+        android:pathData="M52,44A2,2 0,0 1,56 44V50A2,2 0,0 1,52 50Z M54,54.3A2.2,2.2 0,1 1,54 58.7A2.2,2.2 0,1 1,54 54.3Z" />
+</vector>
