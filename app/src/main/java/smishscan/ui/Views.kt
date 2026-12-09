@@ -207,7 +207,6 @@ fun Context.primaryButton(label: String, onClick: () -> Unit): Button = Button(t
     text = label
     setTextAppearance(R.style.TextAppearance_SmishScan_Button)
     setTextColor(colorOf(R.color.on_primary))
-    isAllCaps = false
     background = ripple(rounded(R.color.primary, R.dimen.radius_button), R.dimen.radius_button, R.color.ripple_on_primary)
     stateListAnimator = null
     minHeight = px(R.dimen.touch_target)
